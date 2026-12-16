@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dexray Robinson. Short-form video and social media operator.</title>
+<meta name="description" content="Dexray Robinson edits short-form video and runs social accounts that grow. 26M+ lifetime views tracked across Instagram and TikTok. Toronto area.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Archivo+Narrow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12100e; --ink2:#1c1916; --paper:#f6f1e7; --paper2:#efe7d8;
+  --verm:#e83a1e; --muted:#8a8175; --line:rgba(246,241,231,.16); --line-dark:rgba(18,16,14,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Archivo Narrow",Archivo,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+.kicker{font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--verm)}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:10;background:rgba(18,16,14,.92);backdrop-filter:blur(8px);color:var(--paper)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.wordmark{font-family:"Archivo Narrow",Archivo,sans-serif;font-weight:700;font-size:1.45rem;letter-spacing:.14em;text-decoration:none}
+.wordmark b{color:var(--verm);font-weight:700}
+nav .links{display:flex;gap:22px;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;color:var(--verm)}
+@media(max-width:640px){nav .links a:not(:last-child){display:none}}
+/* hero */
+.hero{background:var(--ink);color:var(--paper);padding:132px 0 0;overflow:hidden}
+.hero .top{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.avatar{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--verm);flex:0 0 auto}
+.hero h1{font-size:clamp(3.2rem,11vw,7.5rem);font-weight:700}
+.hero h1 .ray{color:var(--verm)}
+.hero .role{font-size:clamp(1.05rem,2.6vw,1.5rem);font-weight:500;max-width:640px;margin-top:18px}
+.hero .role strong{color:#fff}
+.hero .sub{color:var(--muted);max-width:600px;margin-top:12px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 54px}
+.btn{display:inline-block;padding:14px 26px;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--verm)}
+.btn.solid{background:var(--verm);color:#fff}
+.btn.ghost{color:var(--paper)}
+.btn:hover{filter:brightness(1.12)}
+.proofbar{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.proofbar div{padding:26px 18px 30px;border-left:1px solid var(--line)}
+.proofbar div:first-child{border-left:none;padding-left:0}
+.proofbar .num{font-family:"Archivo Narrow",Archivo,sans-serif;font-size:clamp(1.9rem,5vw,3.2rem);font-weight:700;line-height:1}
+.proofbar .num span{color:var(--verm)}
+.proofbar .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+@media(max-width:760px){.proofbar{grid-template-columns:1fr 1fr}.proofbar div{padding-left:18px}.proofbar div:nth-child(odd){border-left:none;padding-left:0}}
+/* sections */
+section{padding:84px 0}
+section h2{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:700;margin:10px 0 14px}
+.lede{max-width:680px;color:#4c463d;font-size:1.05rem}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .lede{color:var(--muted)}
+/* clips */
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.clip{background:var(--ink2);border:1px solid var(--line);padding:24px 22px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .15s ease,border-color .15s ease}
+.clip:hover{transform:translateY(-4px);border-color:var(--verm)}
+.clip .views{font-family:"Archivo Narrow",Archivo,sans-serif;font-size:2.6rem;font-weight:700;line-height:1}
+.clip .views span{color:var(--verm);font-size:1.1rem;letter-spacing:.1em}
+.clip h3{font-size:1.25rem;margin-top:6px}
+.clip .meta{color:var(--muted);font-size:.85rem}
+.clip .watch{margin-top:auto;padding-top:16px;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--verm)}
+.clip.total{background:var(--verm);color:#fff;border-color:var(--verm)}
+.clip.total .views span,.clip.total .watch{color:#fff}
+.clip.total .meta{color:rgba(255,255,255,.85)}
+.note{color:var(--muted);font-size:.85rem;margin-top:22px;max-width:720px}
+.note a{color:var(--verm);font-weight:700}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.card{border:1px solid var(--line-dark);padding:28px 24px;background:#fffdf8}
+.card .n{font-family:"Archivo Narrow",Archivo,sans-serif;color:var(--verm);font-weight:700;font-size:1rem;letter-spacing:.2em}
+.card h3{font-size:1.5rem;margin:10px 0 8px}
+.card p{color:#4c463d;font-size:.95rem}
+/* story */
+.story{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
+.story p{color:#4c463d;margin-bottom:16px;max-width:620px}
+.story p strong{color:var(--ink)}
+.split{border:1px solid var(--line-dark);background:#fffdf8}
+.split div{display:flex;justify-content:space-between;gap:16px;padding:18px 22px;border-top:1px solid var(--line-dark)}
+.split div:first-child{border-top:none}
+.split .plat{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+.split .fig{font-family:"Archivo Narrow",Archivo,sans-serif;font-size:1.35rem;font-weight:700;text-align:right}
+.split .fig small{display:block;font-family:Archivo,sans-serif;font-size:.72rem;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+/* tools */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.tools span{border:1px solid var(--line);padding:10px 18px;font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+/* contact */
+.contact{background:var(--verm);color:#fff;padding:84px 0}
+.contact h2{font-size:clamp(2.6rem,8vw,5rem)}
+.contact p{max-width:560px;color:rgba(255,255,255,.9);margin-bottom:34px}
+.contact .row{display:flex;flex-wrap:wrap;gap:14px}
+.contact a{border:2px solid #fff;color:#fff;text-decoration:none;padding:14px 24px;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.contact a:hover{background:#fff;color:var(--verm)}
+footer{background:var(--ink);color:var(--muted);padding:34px 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer .wordmark{color:var(--paper);font-size:1.1rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="wordmark" href="#top">DEX<b>RAY</b></a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#services">What I do</a>
+      <a href="#story">Story</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <img class="avatar" src="assets/dexray.jpg" alt="Dexray Robinson">
+      <div>
+        <p class="kicker">Toronto area. Open to remote work.</p>
+        <h1>Dex<span class="ray">ray</span> Robinson</h1>
+      </div>
+    </div>
+    <p class="role">Short-form video editor and social media operator. I cut clips people actually share, and I run the accounts, calendars, and numbers behind them.</p>
+    <p class="sub">The accounts I run have passed <strong style="color:#fff">26 million lifetime views</strong> across Instagram and TikTok. Every number on this page is tracked on a live dashboard I built. Nothing here is rounded up for show.</p>
+    <div class="cta">
+      <a class="btn solid" href="#work">See the work</a>
+      <a class="btn ghost" href="https://dexrayrobinson.github.io/tcs-dashboard/" target="_blank" rel="noopener">Live performance proof</a>
+    </div>
+    <div class="proofbar">
+      <div><p class="num">26.07<span>M</span></p><p class="lab">Lifetime views, all posts</p></div>
+      <div><p class="num">2,910</p><p class="lab">Posts tracked and measured</p></div>
+      <div><p class="num">200<span>→</span>12k</p><p class="lab">@thatcloudstudio followers in a year</p></div>
+      <div><p class="num">97k</p><p class="lab">Reshares on five featured clips</p></div>
+    </div>
+  </div>
+</header>
+
+<section class="dark" id="work">
+  <div class="wrap">
+    <p class="kicker">Featured work</p>
+    <h2>Five clips. 2.3M views.</h2>
+    <p class="lede">Clips I edited for That Cloud Studio. Together they pulled 2.308M views, about 181k likes, 2,954 comments, 12.3k reposts, and 97.2k reshares. Tap any card to watch the reel.</p>
+    <div class="clips">
+      <a class="clip" href="https://www.instagram.com/thatcloudstudio/" target="_blank" rel="noopener">
+        <p class="views">731k <span>VIEWS</span></p>
+        <h3>We love you brother</h3>
+        <p class="meta">73.1k likes. 972 comments. 36.6k reshares.</p>
+        <p class="watch">Watch on Instagram</p>
+      </a>
+      <a class="clip" href="https://www.instagram.com/reel/DasqikYOP88/" target="_blank" rel="noopener">
+        <p class="views">681k <span>VIEWS</span></p>
+        <h3>Breakfast</h3>
+        <p class="meta">55.7k likes. 1,234 comments. 33k reshares.</p>
+        <p class="watch">Watch the reel</p>
+      </a>
+      <a class="clip" href="https://www.instagram.com/reel/DV7InVmDlsh/" target="_blank" rel="noopener">
+        <p class="views">503k <span>VIEWS</span></p>
+        <h3>Pets</h3>
+        <p class="meta">27.2k likes. 514 comments. 16.9k reshares.</p>
+        <p class="watch">Watch the reel</p>
+      </a>
+      <a class="clip" href="https://www.instagram.com/reel/DdHyXlSu45I/" target="_blank" rel="noopener">
+        <p class="views">360k <span>VIEWS</span></p>
+        <h3>Optics</h3>
+        <p class="meta">24.2k likes. 122 comments. 10.6k reshares.</p>
+        <p class="watch">Watch the reel</p>
+      </a>
+      <a class="clip" href="https://www.instagram.com/reel/DWUz78kjn7F/" target="_blank" rel="noopener">
+        <p class="views">33k <span>VIEWS</span></p>
+        <h3>Youth</h3>
+        <p class="meta">794 likes. 112 comments. Community first, numbers second.</p>
+        <p class="watch">Watch the reel</p>
+      </a>
+      <div class="clip total">
+        <p class="views">2.308M <span>VIEWS</span></p>
+        <h3>Five clip total</h3>
+        <p class="meta">About 181k likes. 2,954 comments. 12.3k reposts. 97.2k reshares.</p>
+        <p class="watch">Edited by Dexray</p>
+      </div>
+    </div>
+    <p class="note">Want the receipts? The <a href="https://dexrayrobinson.github.io/tcs-dashboard/" target="_blank" rel="noopener">live dashboard</a> tracks every post behind these numbers, platform by platform. It is performance proof, updated from the source data.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">What I do</p>
+    <h2>Editing is only half of it</h2>
+    <p class="lede">A good clip dies without a system around it. I bring both. The cut, the calendar, the captions, the comments, and the scoreboard that says what to make next.</p>
+    <div class="grid">
+      <div class="card"><p class="n">01</p><h3>Short-form editing</h3><p>Reels, TikToks, and Shorts cut for the first three seconds. Hooks up front, captions burned in, endings that loop or land. Long sessions in, shareable clips out.</p></div>
+      <div class="card"><p class="n">02</p><h3>Social account management</h3><p>Day to day running of Instagram, TikTok, and LinkedIn accounts. Posting, comments, DMs, and community replies in the voice of the brand, not a template.</p></div>
+      <div class="card"><p class="n">03</p><h3>Content systems and calendars</h3><p>Weekly calendars, repeatable formats, and a pipeline that does not depend on inspiration. People first content that audiences recognize and come back for.</p></div>
+      <div class="card"><p class="n">04</p><h3>Analytics dashboards</h3><p>I built my own reporting dashboard and score every clip on shares, comments, and saves against views. Decisions come from the numbers, not from vibes.</p></div>
+      <div class="card"><p class="n">05</p><h3>AI assisted workflows</h3><p>AI tools for research, captions, first drafts, and clip hunting, with a human making every final call. Faster output, same standards, nothing posted on autopilot.</p></div>
+      <div class="card"><p class="n">06</p><h3>Graphics and design</h3><p>Stories, covers, and promotional graphics in Canva, matched to the brand. Clean, fast, and consistent across every platform the account touches.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="story" style="background:var(--paper2)">
+  <div class="wrap">
+    <p class="kicker">The story</p>
+    <h2>That Cloud Studio</h2>
+    <div class="story">
+      <div>
+        <p>I co-run <strong>Studio 145</strong>, a recording studio in the Toronto area, and I run its public face, <strong>@thatcloudstudio</strong>. When I took the account over it sat around 200 followers. A year later it passed 12,000.</p>
+        <p>The shift was simple. Less studio promotion, more people. The account became the recording studio version of The Office. Real sessions, real personalities, clips cut from moments that were already happening in the room.</p>
+        <p>That approach now runs across Instagram and TikTok with <strong>2,910 posts tracked</strong> on a dashboard I built to measure what actually travels. Shares and reshares lead. Views follow. The featured clips above are what that system produces.</p>
+        <p>I also sit as Vice Board Chair of the Studio 145 Initiative, the co-op behind the studio, and I write and record music of my own. The through line is the same. Make things people feel, then build the system that gets those things seen.</p>
+      </div>
+      <div class="split" aria-label="Views by platform">
+        <div><span class="plat">Instagram</span><span class="fig">21,465,691<small>views · 1,517 posts</small></span></div>
+        <div><span class="plat">TikTok</span><span class="fig">4,590,662<small>views · 1,315 posts</small></span></div>
+        <div><span class="plat">Total tracked</span><span class="fig">26.07M<small>lifetime views · Dec 15, 2026</small></span></div>
+        <div><span class="plat">Growth</span><span class="fig">200 → 12k<small>@thatcloudstudio in a year</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">Tools</p>
+    <h2>What I work in</h2>
+    <p class="lede">The stack behind the output. Editing, design, scheduling, and reporting, plus AI tools wired into the workflow where they earn their place.</p>
+    <div class="tools">
+      <span>CapCut</span><span>DaVinci Resolve</span><span>Canva</span><span>Meta Business Suite</span>
+      <span>Google Analytics</span><span>HubSpot</span><span>Notion</span><span>Instagram and TikTok analytics</span>
+      <span>Claude</span><span>ChatGPT</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker" style="color:#fff">Contact</p>
+    <h2>Let us make<br>something travel</h2>
+    <p>Part-time, contract, or project based. Remote friendly, Toronto area based. If your account needs clips, a system, or both, start here.</p>
+    <div class="row">
+      <a href="mailto:dexrayr@gmail.com">dexrayr@gmail.com</a>
+      <a href="https://www.linkedin.com/in/dexray-robinson-062198128" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/thatcloudstudio/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://dexrayrobinson.github.io/tcs-dashboard/" target="_blank" rel="noopener">Live dashboard</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="wordmark">DEX<b style="color:var(--verm)">RAY</b></span>
+    <span>Dexray Robinson. Toronto area. Numbers verified Dec 15, 2026.</span>
+  </div>
+</footer>
+
+</body>
+</html>
